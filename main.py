@@ -19,7 +19,6 @@ def main():
     llm = LLM(
         # model="gongjy/minimind-3-moe",
         # model="OpenBMB/MiniCPM-V-4.6",
-        # model="gongjy/minimind-3",
         model="gongjy/minimind-3",
 
         gpu_memory_utilization=0.6,
